@@ -7,7 +7,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "my-awesome-app": {
+    "org-management": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -17,14 +17,14 @@
         "build": {
           "builder": "@angular/build:application",
           "options": {
-            "outputPath": "dist/my-awesome-app",
+            "outputPath": "dist/org-management",
             "browser": "src/main.ts",
             "tsConfig": "tsconfig.app.json",
-            "baseHref": "/my-awesome-app/",
+            "baseHref": "/org-management/",
             "assets": [
               {
                 "glob": "index.html",
-                "input": "dist/my-awesome-app",
+                "input": "dist/org-management",
                 "output": "/404.html"
               }
             ],
@@ -60,10 +60,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "my-awesome-app:build:production"
+              "buildTarget": "org-management:build:production"
             },
             "development": {
-              "buildTarget": "my-awesome-app:build:development"
+              "buildTarget": "org-management:build:development"
             }
           },
           "defaultConfiguration": "development"
